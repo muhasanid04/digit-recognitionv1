@@ -1,0 +1,8 @@
+streamlit>=1.53
+streamlit-drawable-canvas[image]==0.10.0
+# If loading digit_model.keras fails, pin this to the TensorFlow version printed in Colab (e.g. tensorflow-cpu==2.xx.x)
+tensorflow-cpu>=2.16
+numpy
+pandas
+pillow
+opencv-python-headless
