@@ -1,0 +1,8 @@
+{
+  "best_config": "D: larger (256-128)",
+  "test_accuracy": 0.9832000136375427,
+  "test_loss": 0.06458144634962082,
+  "logreg_accuracy": 0.9245,
+  "knn_accuracy": 0.9699,
+  "knn_k": 3
+}
